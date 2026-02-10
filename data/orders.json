@@ -1,0 +1,1551 @@
+{
+  "orders": [
+    {
+      "id": "order_1740096737310",
+      "customerInfo": {
+        "name": "saad saif",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T00:12"
+      },
+      "items": [
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 6,
+      "orderDate": "2025-02-21T00:12:16.636Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740096775806",
+      "customerInfo": {
+        "name": "saif saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T00:12"
+      },
+      "items": [
+        {
+          "id": "5",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 7
+        }
+      ],
+      "totalPrice": 36,
+      "orderDate": "2025-02-21T00:12:55.781Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740096929232",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T00:15"
+      },
+      "items": [
+        {
+          "id": "4",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 3
+        },
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 22,
+      "orderDate": "2025-02-21T00:15:28.966Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740097380833",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T00:22"
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 1,
+      "orderDate": "2025-02-21T00:23:00.652Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740097406880",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T00:23"
+      },
+      "items": [
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 4
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 21,
+      "orderDate": "2025-02-21T00:23:26.852Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740097456741",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T00:24"
+      },
+      "items": [
+        {
+          "id": "11",
+          "name": "Tacos",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 2
+        }
+      ],
+      "totalPrice": 4,
+      "orderDate": "2025-02-21T00:24:16.726Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740097491665",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T00:24"
+      },
+      "items": [
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "12",
+          "name": "Pizza",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "11",
+          "name": "Tacos",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "10",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 10,
+      "orderDate": "2025-02-21T00:24:51.647Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740097866678",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T00:30"
+      },
+      "items": [
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 2
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 11,
+      "orderDate": "2025-02-21T00:31:06.499Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740179326084",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T23:08"
+      },
+      "items": [
+        {
+          "id": "tea",
+          "name": "Moroccan Tea",
+          "price": 2,
+          "image": "/images/products/tea.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "hrira",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "beghrir",
+          "name": "Beghrir",
+          "price": 2,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "chebakia",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 8,
+      "orderDate": "2025-02-21T23:08:44.281Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740180413418",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T23:26"
+      },
+      "items": [
+        {
+          "id": "tea",
+          "name": "Moroccan Tea",
+          "price": 2,
+          "image": "/images/products/tea.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "hrira",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "hsoua",
+          "name": "Hsoua",
+          "price": 3,
+          "image": "/images/products/hsoua.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "msemen",
+          "name": "Msemen",
+          "price": 2,
+          "image": "/images/products/msemen.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "beghrir",
+          "name": "Beghrir",
+          "price": 2,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "chebakia",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "briwat",
+          "name": "Briwat",
+          "price": 1,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "5",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 2
+        },
+        {
+          "id": "4",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 29,
+      "orderDate": "2025-02-21T23:26:51.881Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740180476647",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-21T23:27"
+      },
+      "items": [
+        {
+          "id": "tea",
+          "name": "Moroccan Tea",
+          "price": 2,
+          "image": "/images/products/tea.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "hrira",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "beghrir",
+          "name": "Beghrir",
+          "price": 2,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "chebakia",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 8,
+      "orderDate": "2025-02-21T23:27:56.568Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740234981558",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-22T14:36"
+      },
+      "items": [
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 10,
+      "orderDate": "2025-02-22T14:36:21.493Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740235150111",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-22T14:39"
+      },
+      "items": [
+        {
+          "id": "tea",
+          "name": "Moroccan Tea",
+          "price": 2,
+          "image": "/images/products/tea.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "hrira",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "msemen",
+          "name": "Msemen",
+          "price": 2,
+          "image": "/images/products/msemen.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "chebakia",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 8,
+      "orderDate": "2025-02-22T14:39:09.777Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740235278485",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-22T14:41"
+      },
+      "items": [
+        {
+          "id": "tea",
+          "name": "Moroccan Tea",
+          "price": 2,
+          "image": "/images/products/tea.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "hrira",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "msemen",
+          "name": "Msemen",
+          "price": 2,
+          "image": "/images/products/msemen.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "chebakia",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "5",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "6",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 12,
+      "orderDate": "2025-02-22T14:41:18.184Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740239522198",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-22T16:51"
+      },
+      "items": [
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 5,
+      "orderDate": "2025-02-22T15:52:01.098Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740240030674",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-22T17:00"
+      },
+      "items": [
+        {
+          "id": "package_1740239996135",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 1,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 1
+            },
+            {
+              "id": "msemen",
+              "name": "Msemen",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "4",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 16,
+      "orderDate": "2025-02-22T16:00:29.657Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740240190644",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-23T17:03"
+      },
+      "items": [
+        {
+          "id": "package_1740240143035",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 1,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 1
+            },
+            {
+              "id": "beghrir",
+              "name": "Beghrir",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 9,
+      "orderDate": "2025-02-22T16:03:09.855Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740242141937",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-23T17:35"
+      },
+      "items": [
+        {
+          "id": "package_1740242114679",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 2,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 1
+            },
+            {
+              "id": "beghrir",
+              "name": "Beghrir",
+              "quantity": 1
+            },
+            {
+              "id": "briwat",
+              "name": "Briwat",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 3
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 3
+        }
+      ],
+      "totalPrice": 34,
+      "orderDate": "2025-02-22T16:35:40.328Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740242895984",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-23T17:48"
+      },
+      "items": [
+        {
+          "id": "package_1740242862645",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 2,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 1
+            },
+            {
+              "id": "msemen",
+              "name": "Msemen",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "5",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 22,
+      "orderDate": "2025-02-22T16:48:14.264Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740243218962",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-23T17:53"
+      },
+      "items": [
+        {
+          "id": "package_1740243135157",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 1,
+          "image": "/images/products/coffee.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "coffee",
+              "name": "Coffee",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 1
+            },
+            {
+              "id": "msemen",
+              "name": "Msemen",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "package_1740243171112",
+          "name": "5 Person Package",
+          "price": 40,
+          "quantity": 1,
+          "image": "/images/products/coffee.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "coffee",
+              "name": "Coffee",
+              "quantity": 1
+            },
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "quantity": 4
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 5
+            },
+            {
+              "id": "beghrir",
+              "name": "Beghrir",
+              "quantity": 5
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "quantity": 5
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 50,
+      "orderDate": "2025-02-22T16:53:37.998Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740243724688",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-22T18:01"
+      },
+      "items": [
+        {
+          "id": "package_1740243710712",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 1,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 1
+            },
+            {
+              "id": "beghrir",
+              "name": "Beghrir",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "quantity": 1
+            }
+          ]
+        }
+      ],
+      "totalPrice": 8,
+      "orderDate": "2025-02-22T17:02:02.303Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740252422718",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-23T20:26"
+      },
+      "items": [
+        {
+          "id": "package_1740252405005",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 1,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 1
+            },
+            {
+              "id": "beghrir",
+              "name": "Beghrir",
+              "quantity": 1
+            },
+            {
+              "id": "briwat",
+              "name": "Briwat",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "6",
+          "name": "hrira",
+          "price": 2,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 16,
+      "orderDate": "2025-02-22T19:27:02.095Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740252606645",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliveryTime": "2025-02-27T20:30"
+      },
+      "items": [
+        {
+          "id": "package_1740252593474",
+          "name": "3 Person Package",
+          "price": 24,
+          "quantity": 1,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "quantity": 2
+            },
+            {
+              "id": "coffee",
+              "name": "Coffee",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "quantity": 3
+            },
+            {
+              "id": "beghrir",
+              "name": "Beghrir",
+              "quantity": 3
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "quantity": 3
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 30,
+      "orderDate": "2025-02-22T19:30:06.335Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740258326273",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "17:00"
+      },
+      "items": [
+        {
+          "id": "1",
+          "name": "Beghrir",
+          "price": 4,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Briwat",
+          "price": 5,
+          "image": "/images/products/briwat.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 9,
+      "orderDate": "2025-02-22T21:05:26.113Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740440643637",
+      "customerInfo": {
+        "name": "choaib saifeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "17:23"
+      },
+      "items": [
+        {
+          "id": "prod_4",
+          "name": "Beghrir",
+          "price": 2,
+          "image": "/images/products/beghrir.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "prod_5",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 18,
+      "deliveryFee": 15,
+      "orderDate": "2025-02-25T23:44:02.007Z",
+      "isForTomorrow": true,
+      "status": "processing"
+    },
+    {
+      "id": "order_1740440846858",
+      "customerInfo": {
+        "name": "meryem hallo",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "16:23"
+      },
+      "items": [
+        {
+          "id": "prod_5",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg",
+          "quantity": 1
+        },
+        {
+          "id": "prod_2",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 19,
+      "deliveryFee": 15,
+      "orderDate": "2025-02-25T23:47:26.543Z",
+      "isForTomorrow": true,
+      "status": "pending"
+    },
+    {
+      "id": "order_1740605359351",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "15:25"
+      },
+      "items": [
+        {
+          "id": "prod_5",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg"
+        },
+        {
+          "id": "prod_4",
+          "name": "Beghrir",
+          "price": 2,
+          "image": "/images/products/beghrir.jpeg"
+        }
+      ],
+      "totalPrice": 15,
+      "deliveryFee": 15,
+      "isForTomorrow": true,
+      "orderDate": "2025-02-26T21:29:19.351Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740607274131",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "15:25"
+      },
+      "items": [
+        {
+          "id": "prod_2",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg"
+        },
+        {
+          "id": "prod_4",
+          "name": "Beghrir",
+          "price": 2,
+          "image": "/images/products/beghrir.jpeg"
+        },
+        {
+          "id": "prod_5",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg"
+        }
+      ],
+      "totalPrice": 15,
+      "deliveryFee": 15,
+      "isForTomorrow": true,
+      "orderDate": "2025-02-26T22:01:14.131Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740609418913",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "15:25"
+      },
+      "items": [
+        {
+          "id": "prod_2",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg"
+        },
+        {
+          "id": "prod_4",
+          "name": "Beghrir",
+          "price": 2,
+          "image": "/images/products/beghrir.jpeg"
+        }
+      ],
+      "totalPrice": 15,
+      "deliveryFee": 15,
+      "isForTomorrow": true,
+      "orderDate": "2025-02-26T22:36:58.913Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740609769836",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "14:25"
+      },
+      "items": [
+        {
+          "id": "prod_5",
+          "name": "Chebakia",
+          "price": 1,
+          "image": "/images/products/chebakia.jpeg"
+        },
+        {
+          "id": "prod_4",
+          "name": "Beghrir",
+          "price": 2,
+          "image": "/images/products/beghrir.jpeg"
+        }
+      ],
+      "totalPrice": 15,
+      "deliveryFee": 15,
+      "isForTomorrow": true,
+      "orderDate": "2025-02-26T22:42:49.836Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740622579280",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "16:25"
+      },
+      "items": [
+        {
+          "id": "package_1740622455724",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 1,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "price": 2,
+              "image": "/images/products/tea.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "price": 3,
+              "image": "/images/products/hrira.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "msemen",
+              "name": "Msemen",
+              "price": 2,
+              "image": "/images/products/msemen.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "price": 1,
+              "image": "/images/products/chebakia.jpeg",
+              "quantity": 1
+            }
+          ]
+        }
+      ],
+      "totalPrice": 15,
+      "deliveryFee": 15,
+      "isForTomorrow": false,
+      "orderDate": "2025-02-27T02:16:19.280Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740623961302",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": ""
+      },
+      "items": [
+        {
+          "id": "package_1740623940523",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 1,
+          "image": "/images/products/tea.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "tea",
+              "name": "Moroccan Tea",
+              "price": 2,
+              "image": "/images/products/tea.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "price": 3,
+              "image": "/images/products/hrira.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "msemen",
+              "name": "Msemen",
+              "price": 2,
+              "image": "/images/products/msemen.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "price": 1,
+              "image": "/images/products/chebakia.jpeg",
+              "quantity": 1
+            }
+          ]
+        }
+      ],
+      "totalPrice": 15,
+      "deliveryFee": 15,
+      "isForTomorrow": false,
+      "orderDate": "2025-02-27T02:39:21.302Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740701049416",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "15:26"
+      },
+      "items": [
+        {
+          "id": "prod_2",
+          "name": "Hrira",
+          "price": 3,
+          "image": "/images/products/hrira.jpeg"
+        },
+        {
+          "id": "package_1740700904337",
+          "name": "1 Person Package",
+          "price": 8,
+          "quantity": 1,
+          "image": "/images/products/coffee.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "coffee",
+              "name": "Coffee",
+              "price": 2,
+              "image": "/images/products/coffee.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "price": 3,
+              "image": "/images/products/hrira.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "price": 1,
+              "image": "/images/products/chebakia.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "msemen",
+              "name": "Msemen",
+              "price": 2,
+              "image": "/images/products/msemen.jpeg",
+              "quantity": 1
+            }
+          ]
+        },
+        {
+          "id": "package_1740700963194",
+          "name": "3 Person Package",
+          "price": 24,
+          "quantity": 1,
+          "image": "/images/products/coffee.jpeg",
+          "isPackage": true,
+          "packageItems": [
+            {
+              "id": "coffee",
+              "name": "Coffee",
+              "price": 2,
+              "image": "/images/products/coffee.jpeg",
+              "quantity": 3
+            },
+            {
+              "id": "hrira",
+              "name": "Hrira",
+              "price": 3,
+              "image": "/images/products/hrira.jpeg",
+              "quantity": 2
+            },
+            {
+              "id": "hsoua",
+              "name": "Hsoua",
+              "price": 3,
+              "image": "/images/products/hsoua.jpeg",
+              "quantity": 1
+            },
+            {
+              "id": "chebakia",
+              "name": "Chebakia",
+              "price": 1,
+              "image": "/images/products/chebakia.jpeg",
+              "quantity": 3
+            },
+            {
+              "id": "msemen",
+              "name": "Msemen",
+              "price": 2,
+              "image": "/images/products/msemen.jpeg",
+              "quantity": 3
+            }
+          ]
+        }
+      ],
+      "totalPrice": 15,
+      "deliveryFee": 15,
+      "isForTomorrow": false,
+      "orderDate": "2025-02-28T00:04:09.416Z",
+      "status": "pending"
+    },
+    {
+      "id": "order_1740788442707",
+      "customerInfo": {
+        "name": "soundous saadeddine",
+        "email": "soundoussaadeddine16@gmail.com",
+        "phone": "0612711750",
+        "address": "derb foukara rue 30 n 113 casablanca",
+        "deliverySlot": "14:27"
+      },
+      "items": [
+        {
+          "id": "prod_1740262483595",
+          "name": "coffee",
+          "price": 10,
+          "image": "data:image/jpeg;base64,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",
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 15,
+      "deliveryFee": 15,
+      "isForTomorrow": false,
+      "orderDate": "2025-03-01T00:20:42.707Z",
+      "status": "pending"
+    }
+  ]
+}

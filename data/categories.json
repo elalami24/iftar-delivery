@@ -1,0 +1,21 @@
+{
+  "categories":
+   [
+    {
+      "name": "Drinks",
+      "tags": ["jus", "eau", "the", "coffee" ]
+    },
+    {
+      "name": "Fast Food",
+      "tags": ["burger", "pizza", "sandwich", "salade", "wrap"]
+    },
+    {
+      "name": "Boulangerie",
+      "tags": ["pain", "croissant", "bagel", "muffin", "cake"]
+    },
+    {
+      "name": "Traditional",
+      "tags": ["sucré", "salé", "soupe"]
+    }
+  ]
+} 
